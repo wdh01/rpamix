@@ -1,4 +1,4 @@
-﻿# rpamix
+# rpamix
 
 RPA 相关项目集合（Git submodules）。
 

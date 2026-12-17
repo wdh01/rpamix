@@ -1,4 +1,4 @@
-﻿[submodule "auto-console"]
+[submodule "auto-console"]
 	path = auto-console
 	url = https://github.com/wdh01/auto-console.git
 
