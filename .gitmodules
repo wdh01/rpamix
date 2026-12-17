@@ -1,0 +1,11 @@
+﻿[submodule "auto-console"]
+	path = auto-console
+	url = https://github.com/wdh01/auto-console.git
+
+[submodule "rpadashboard"]
+	path = rpadashboard
+	url = https://github.com/wdh01/rpadashboard.git
+
+[submodule "vlmagent"]
+	path = vlmagent
+	url = https://github.com/wdh01/vlmagent.git
