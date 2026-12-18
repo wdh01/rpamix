@@ -35,11 +35,11 @@ git submodule update --remote --merge
 - auto-console需要一个服务端，有多少台执行电脑就多少个执行端。先在服务端电脑运行`setup_env.bat runtime`进行初始化环境，初始化完成会多一个runtime文件夹。然后下载一个同步软件[Releases · GermanCoding/SyncTrayzor · GitHub](https://github.com/GermanCoding/SyncTrayzor/releases)，将auto-console整个项目包含runtime一起同步到执行机器。服务端双击AutoConsole.bat，选择第1项；执行端双击start_agent.bat，启动woker进程，用于接受调度任务。该项目基于prefect 3.8.7做调度，prefect默认使用sqlite，建议自己安装postgresql后配置prefect使用pgsql数据库，参考：
   1、D:\Code\AutoConsole\runtime\python\python.exe -m pip install "prefect[postgresql]"
   2、用pgadmin创建数据库prefect
-  3、D:\Code\AutoConsole\runtime\python\python.exe -m prefect config set PREFECT_SERVER_DATABASE_CONNECTION_URL="postgresql+asyncpg://postgres:654321@localhost:5432/prefect"
+  3、D:\Code\AutoConsole\runtime\python\python.exe -m prefect config set PREFECT_SERVER_DATABASE_CONNECTION_URL="postgresql+asyncpg://postgres:654321@localhost:5432/prefect"![](assets\5de292da48d167fddbd88fc00467286684c69275.jpg)
 
-- rpadashboard只需要服务端启动，公司内的人只需通过内网ip访问即可。直接双击start.bat，会自行安装完并启动。如果需要用户端能够查看rpa执行数据、修改数据，需要配置`rpadashboard\backend\.env`的MYSQL部分。
+- rpadashboard只需要服务端启动，公司内的人只需通过内网ip访问即可。直接双击start.bat，会自行安装完并启动。如果需要用户端能够查看rpa执行数据、修改数据，需要配置`rpadashboard\backend\.env`的MYSQL部分。![](assets\c3397d6d51c3f993ff69014f1edc572ed9b8055a.jpg)
 
-- vlmagent可用可不用。这是我打算用于接入视觉模型做自动化的库，目前只实现了CDP插件部分。里面插件的作用影刀插件一样，只要安装上，就可以自动化操作这个浏览器，具体请看vlmagent的readme。
+- vlmagent可用可不用。这是我打算用于接入视觉模型做自动化的库，目前只实现了CDP插件部分。里面插件的作用影刀插件一样，只要安装上，就可以自动化操作这个浏览器，具体请看vlmagent的readme。![](assets\ff7e336d59bd30b5c2e412bee7666e52963ef278.jpg)
 
 ## 赞助
 
