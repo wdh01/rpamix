@@ -36,13 +36,13 @@ git submodule update --remote --merge
   1、D:\Code\AutoConsole\runtime\python\python.exe -m pip install "prefect[postgresql]"
   2、用pgadmin创建数据库prefect
   3、D:\Code\AutoConsole\runtime\python\python.exe -m prefect config set PREFECT_SERVER_DATABASE_CONNECTION_URL="postgresql+asyncpg://postgres:654321@localhost:5432/prefect"
-  ![](assets\5de292da48d167fddbd88fc00467286684c69275.jpg)
+  <img src="assets\5de292da48d167fddbd88fc00467286684c69275.jpg" title="" alt="" data-align="center" />
 
 - rpadashboard只需要服务端启动，公司内的人只需通过内网ip访问即可。直接双击start.bat，会自行安装完并启动。如果需要用户端能够查看rpa执行数据、修改数据，需要配置`rpadashboard\backend\.env`的MYSQL部分。
-![](assets\c3397d6d51c3f993ff69014f1edc572ed9b8055a.jpg)
+  <img src="assets\c3397d6d51c3f993ff69014f1edc572ed9b8055a.jpg" title="" alt="" data-align="center" />
 
 - vlmagent可用可不用。这是我打算用于接入视觉模型做自动化的库，目前只实现了CDP插件部分。里面插件的作用影刀插件一样，只要安装上，就可以自动化操作这个浏览器，具体请看vlmagent的readme。
-![](assets\ff7e336d59bd30b5c2e412bee7666e52963ef278.jpg)
+  <img title="" src="assets\ff7e336d59bd30b5c2e412bee7666e52963ef278.jpg" alt="" width="665" data-align="center" />
 
 ## 赞助
 
