@@ -34,7 +34,11 @@ git submodule update --remote --merge
 
 - auto-console需要一个服务端，有多少台执行电脑就多少个执行端。先在服务端电脑运行`setup_env.bat runtime`进行初始化环境，初始化完成会多一个runtime文件夹。然后下载一个同步软件[Releases · GermanCoding/SyncTrayzor · GitHub](https://github.com/GermanCoding/SyncTrayzor/releases)，将auto-console整个项目包含runtime一起同步到执行机器。服务端双击AutoConsole.bat，选择第1项；执行端双击start_agent.bat，启动woker进程，用于接受调度任务。该项目基于prefect 3.8.7做调度，prefect默认使用sqlite，建议自己安装postgresql后配置prefect使用pgsql数据库，参考：
   1、D:\Code\AutoConsole\runtime\python\python.exe -m pip install "prefect[postgresql]"
+
+  
   2、用pgadmin创建数据库prefect
+
+  
   3、D:\Code\AutoConsole\runtime\python\python.exe -m prefect config set PREFECT_SERVER_DATABASE_CONNECTION_URL="postgresql+asyncpg://postgres:654321@localhost:5432/prefect"
   <img src="assets\5de292da48d167fddbd88fc00467286684c69275.jpg" title="" alt="" data-align="center" />
 
